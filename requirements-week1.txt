@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+plotly
+jupyter
+notebook
+scikit-learn
+pyyaml
+tqdm
+pypdf
